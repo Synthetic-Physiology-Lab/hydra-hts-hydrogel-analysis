@@ -1,0 +1,9 @@
+numpy
+matplotlib
+imageio
+scikit-image
+aicsimageio
+tifffile
+PyYAML
+joblib
+Pillow
